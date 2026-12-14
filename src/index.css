@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand palette */
+  --color-primary: #664ca7;
+  --color-primary-dark: #553c94;
+  --color-primary-light: #8a73c4;
+  --color-blob: #c8bce2;
+  --color-lavender: #f8f5fc;
+  --color-lavender-2: #f1edf9;
+  --color-line: #ebe6f4;
+  --color-pink: #f25769;
+  --color-pink-dark: #e04358;
+  --color-pink-soft: #fde1eb;
+  --color-blush: #fbf1f4;
+  --color-ink: #1c1a24;
+  --color-body: #4a4657;
+  --color-muted: #6f6b7c;
+
+  /* Fonts (loaded via @font-face above) */
+  --font-serif: "Lora", Georgia, serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-script: "Allura", cursive;
+
+  --shadow-card: 0 6px 24px -10px rgba(102, 76, 167, 0.18);
+  --shadow-soft: 0 2px 10px -2px rgba(28, 26, 36, 0.06);
+}
